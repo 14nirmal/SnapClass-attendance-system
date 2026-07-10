@@ -18,7 +18,7 @@ def get_voice_embedding(audio_bytes):
         wav = preprocess_wav(audio)
         embedding = encoder.embed_utterance(wav)
         return embedding.tolist()
-    except Exception as e:
+    except Exception as e:  
         st.error('Voice recog error')
         return None
     
