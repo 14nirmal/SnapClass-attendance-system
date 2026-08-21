@@ -30,11 +30,6 @@ An intelligent attendance management system that enables teachers to take attend
 
 ---
 
-# 🚀 Live Demo
-
-🔗 **Application:** https://snapclass-system-attendance.streamlit.app/
-
----
 
 # 📖 Overview
 
