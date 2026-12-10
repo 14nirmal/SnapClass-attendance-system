@@ -9,7 +9,7 @@
 <p>
 An intelligent attendance management system that enables teachers to take attendance effortlessly using <strong>Face Recognition</strong>, <strong>Voice Recognition</strong>, and <strong>QR-based Enrollment</strong>, powered by <strong>Streamlit</strong> and <strong>Supabase</strong>.
 </p>
-
+ 
 
 
 <p>
